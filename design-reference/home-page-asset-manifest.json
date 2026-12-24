@@ -1,0 +1,29 @@
+{
+  "brand": "Eterna Solution",
+  "page": "Home",
+  "design": "Corporate Trust",
+  "market": "United States",
+  "focus": "IT recruitment and staffing",
+  "source": "E:/Projects/eterna-solution/home-page (authoritative package; supersedes the earlier eterna-solution-home-page-ui-and-assets.zip)",
+  "files": {
+    "ui/home-page-full-ui.png": "Complete long-page homepage UI visual reference (includes asset sidebar).",
+    "content/home.json": "Authoritative homepage copy, section order, CTAs, asset paths and SEO fields.",
+    "images/home-hero-team.png": "Hero photograph (1536x1024); also used for the featured banner because the package ships no banner/CTA photos.",
+    "icons/": "Editable SVG icons for services, industries, process and checklist elements.",
+    "brand/": "Primary and white SVG wordmarks and CSS design tokens.",
+    "docs/asset-manifest.json": "Package asset manifest.",
+    "HOME-PAGE-PROMPT.txt": "Homepage build requirements."
+  },
+  "production": {
+    "public/images/home/home-hero-team.png": "Hero + featured banner photo (copied from package).",
+    "public/images/og/home-page.webp": "OG/social image, generated 1200x630 from brand tokens (package ships none).",
+    "public/icons/home/*.svg": "Package section icons plus cart and factory SVGs added for the Retail & E-commerce and Manufacturing homepage cards.",
+    "public/logo/": "Package wordmarks."
+  },
+  "missing-from-package": [
+    "banner-tech-team.jpg (mockup sidebar banner photo) — banner reuses hero photo instead.",
+    "cta-bg-building.jpg (mockup sidebar CTA photo) — final CTA renders as a solid navy card instead.",
+    "Why-section team-profile photo — section renders as a centered checklist without an image."
+  ],
+  "important": "The UI mockup is a visual reference, not production HTML. Do not publish the sample metrics (500+, 100+, 95%, 10+) unless verified. The mockup sidebar images listed as missing are not in the package; do not crop them out of the mockup."
+}

@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "name": "Eterna Solution",
+    "logo": "/logo/logo-primary.svg",
+    "logoAlt": "Eterna Solution",
+    "tagline": "Connecting talent. Building businesses."
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Industries", "href": "/industries" },
+    { "label": "For Employers", "href": "/for-employers" },
+    { "label": "For Candidates", "href": "/for-candidates" },
+    { "label": "Blog", "href": "/blog" }
+  ],
+  "hireCta": { "label": "Hire Talent", "href": "/#contact" },
+  "footer": {
+    "introduction": "A US-focused IT recruitment and staffing partner, connecting businesses with top technology talent.",
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Industries", "href": "/industries" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "Contact", "href": "/#contact" }
+    ],
+    "employerLinks": [
+      { "label": "Hire Talent", "href": "/#contact" },
+      { "label": "Our Services", "href": "/services" },
+      { "label": "Why Choose Us", "href": "/#why-eterna" }
+    ],
+    "candidateLinks": [
+      { "label": "Explore Jobs", "href": "/#contact" },
+      { "label": "Submit Resume", "href": "/#contact" },
+      { "label": "Career Support", "href": "/#contact" }
+    ],
+    "legalLabels": ["Privacy Policy", "Terms & Conditions", "Cookie Policy", "Payment & Refund"]
+  }
+}

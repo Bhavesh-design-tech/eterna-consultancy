@@ -1,0 +1,112 @@
+{
+  "slug": "for-candidates",
+  "title": "Build Your IT Career with Eterna Solution",
+  "description": "Explore exciting opportunities with top US companies and take the next step in your technology career.",
+  "seo": {
+    "title": "Build Your IT Career with Eterna Solution | For Candidates",
+    "description": "Explore exciting IT opportunities with top US companies. Create your profile and get matched with the right roles through Eterna Solution.",
+    "canonical": "/for-candidates",
+    "ogTitle": "For Candidates | Eterna Solution",
+    "ogDescription": "Explore exciting opportunities with top US companies and take the next step in your technology career.",
+    "ogImage": "/images/candidates/candidates-hero-photo.webp",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  },
+  "hero": {
+    "heading": "Build Your IT Career with Eterna Solution",
+    "description": "Explore exciting opportunities with top US companies and take the next step in your technology career.",
+    "image": "/images/candidates/candidates-hero-photo.webp",
+    "imageAlt": "Technology professionals celebrating together in a modern office",
+    "primaryCta": { "label": "Explore Jobs", "href": "/#contact" },
+    "secondaryCta": { "label": "Create Your Profile", "href": "/#contact" }
+  },
+  "benefits": [
+    {
+      "icon": "/icons/candidates/briefcase.svg",
+      "title": "Top US Opportunities",
+      "description": "Work with leading and growing companies."
+    },
+    {
+      "icon": "/icons/candidates/rocket.svg",
+      "title": "Career Growth",
+      "description": "Build new skills and advance your career."
+    },
+    {
+      "icon": "/icons/candidates/laptop.svg",
+      "title": "Flexible Work Models",
+      "description": "Remote, on-site, and hybrid roles."
+    },
+    {
+      "icon": "/icons/candidates/users.svg",
+      "title": "End-to-End Support",
+      "description": "Guidance from application to onboarding."
+    }
+  ],
+  "opportunities": {
+    "eyebrow": "Opportunities for You",
+    "heading": "Explore IT Roles Across Top Industries",
+    "description": "Find roles that match your skills, experience, and career goals.",
+    "items": [
+      {
+        "icon": "/icons/candidates/code.svg",
+        "title": "Software Development",
+        "image": "/images/candidates/industry-software-development.webp",
+        "imageAlt": "Source code displayed on a computer screen"
+      },
+      {
+        "icon": "/icons/candidates/cloud.svg",
+        "title": "Cloud & DevOps",
+        "image": "/images/candidates/industry-cloud-devops.webp",
+        "imageAlt": "Rows of servers glowing blue in a data center"
+      },
+      {
+        "icon": "/icons/candidates/chart.svg",
+        "title": "Data & Analytics",
+        "image": "/images/candidates/industry-data-analytics.webp",
+        "imageAlt": "Analytics dashboard with bar charts on a laptop"
+      },
+      {
+        "icon": "/icons/candidates/shield.svg",
+        "title": "Cybersecurity",
+        "image": "/images/candidates/industry-cybersecurity.webp",
+        "imageAlt": "Laptop screen displaying a security padlock icon"
+      },
+      {
+        "icon": "/icons/candidates/layers.svg",
+        "title": "AI & Machine Learning",
+        "image": "/images/candidates/industry-ai-machine-learning.webp",
+        "imageAlt": "Close-up of gold contacts on a computer processor"
+      }
+    ]
+  },
+  "candidateJourney": {
+    "eyebrow": "Our Candidate Journey",
+    "heading": "A Simple & Transparent Hiring Process",
+    "description": "From application to onboarding, we make your job search smooth and hassle-free.",
+    "steps": [
+      { "icon": "/icons/candidates/file-pen.svg", "title": "1. Create Your Profile" },
+      { "icon": "/icons/candidates/search.svg", "title": "2. Explore Relevant Jobs" },
+      { "icon": "/icons/candidates/users.svg", "title": "3. Interview with Top Companies" },
+      { "icon": "/icons/candidates/handshake.svg", "title": "4. Get Your Offer" },
+      { "icon": "/icons/candidates/rocket.svg", "title": "5. Start Your Journey" }
+    ]
+  },
+  "whyJoin": {
+    "heading": "Why Join Eterna Solution?",
+    "image": "/images/candidates/candidates-career-support-photo.webp",
+    "imageAlt": "Technology professional working at a laptop in a bright office",
+    "points": [
+      "Access to verified, high-quality job opportunities",
+      "Work with reputed US-based companies",
+      "Personalized career guidance and support",
+      "Faster and transparent hiring process",
+      "Long-term career growth and stability"
+    ]
+  },
+  "closingCta": {
+    "icon": "/icons/candidates/users.svg",
+    "heading": "Ready to Take the Next Step?",
+    "description": "Create your profile and get matched with the right opportunities.",
+    "cta": { "label": "Explore Jobs", "href": "/#contact" }
+  }
+}

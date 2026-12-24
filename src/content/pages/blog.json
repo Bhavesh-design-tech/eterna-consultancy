@@ -1,0 +1,158 @@
+{
+  "slug": "blog",
+  "title": "Blog",
+  "description": "Expert perspectives, industry trends, and practical guidance to help US businesses hire, grow, and build high-performing technology teams.",
+  "seo": {
+    "title": "IT Recruitment Insights & Hiring Trends | Eterna Solution Blog",
+    "description": "Explore IT hiring trends, talent acquisition strategies, technology skills and US job market insights from Eterna Solution.",
+    "canonical": "/blog",
+    "ogTitle": "Insights on IT Hiring, Talent & the US Job Market",
+    "ogDescription": "Expert perspectives, industry trends, and practical guidance for employers and IT professionals.",
+    "ogImage": "/images/blog/blog-featured-it-professional.webp",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  },
+  "hero": {
+    "eyebrow": "OUR BLOG",
+    "heading": "Insights on IT Hiring, Talent & the US Job Market",
+    "body": "Expert perspectives, industry trends, and practical guidance to help you hire, grow, and build high-performing tech teams.",
+    "image": "/images/blog/blog-featured-it-professional.webp",
+    "imageAlt": "Modern professional workspace with laptop, plant and city office view"
+  },
+  "allArticles": {
+    "label": "All Articles",
+    "countLabel": "24"
+  },
+  "categories": [
+    {
+      "name": "Hiring Strategy",
+      "countLabel": "8",
+      "icon": "/icons/blog/briefcase.svg",
+      "slug": "hiring-strategy"
+    },
+    {
+      "name": "Market Trends",
+      "countLabel": "6",
+      "icon": "/icons/blog/chart.svg",
+      "slug": "market-trends"
+    },
+    {
+      "name": "Talent Management",
+      "countLabel": "5",
+      "icon": "/icons/blog/users.svg",
+      "slug": "talent-management"
+    },
+    {
+      "name": "IT Careers",
+      "countLabel": "5",
+      "icon": "/icons/blog/laptop.svg",
+      "slug": "it-careers"
+    }
+  ],
+  "articles": [
+    {
+      "category": "Hiring Strategy",
+      "title": "IT Hiring Trends in the US for 2026",
+      "excerpt": "Key recruitment trends and talent insights US businesses should watch in 2026.",
+      "date": "2026-12-18",
+      "readingTime": "7 min read",
+      "image": "/images/blog/blog-hiring-team.webp",
+      "imageAlt": "Recruitment professionals collaborating in a modern office",
+      "href": "/blog/it-hiring-trends-us-2026"
+    },
+    {
+      "category": "Talent Management",
+      "title": "How to Build a High-Performing Remote Tech Team",
+      "excerpt": "Practical tips to hire, onboard, and manage distributed IT teams effectively.",
+      "date": "2026-12-10",
+      "readingTime": "6 min read",
+      "image": "/images/blog/blog-remote-work.webp",
+      "imageAlt": "Professional working at a laptop in a bright office",
+      "href": "/blog/build-high-performing-remote-tech-team"
+    },
+    {
+      "category": "Talent Management",
+      "title": "How to Build a Future-Ready IT Workforce",
+      "excerpt": "A practical guide for US businesses to build, develop, and retain a skilled IT workforce that can adapt to evolving technology and market demands.",
+      "date": "2026-12-10",
+      "readingTime": "8 min read",
+      "image": "/images/blog/future-ready-workforce-team.webp",
+      "imageAlt": "Four technology professionals collaborating around a laptop in a bright modern office",
+      "href": "/blog/how-to-build-a-future-ready-it-workforce",
+      "published": true
+    },
+    {
+      "category": "Market Trends",
+      "title": "Top IT Skills US Companies Are Hiring for in 2026",
+      "excerpt": "A look at the most in-demand technology skills and roles across the US market.",
+      "date": "2026-12-05",
+      "readingTime": "6 min read",
+      "image": "/images/blog/blog-new-york-market.webp",
+      "imageAlt": "New York City skyline at sunset",
+      "href": "/blog/top-it-skills-us-companies-hiring-2026"
+    },
+    {
+      "category": "IT Careers",
+      "title": "Contract vs. Full-Time Hiring: What’s Best for Your Business?",
+      "excerpt": "Compare hiring models, benefits, and use cases to choose the right approach.",
+      "date": "2026-11-28",
+      "readingTime": "6 min read",
+      "image": "/images/blog/blog-technology-coding.webp",
+      "imageAlt": "Software developer working on code at a laptop",
+      "href": "/blog/contract-vs-full-time-hiring"
+    },
+    {
+      "category": "Hiring Strategy",
+      "title": "How to Attract and Retain Top IT Talent",
+      "excerpt": "Proven strategies to improve your employer brand and keep skilled tech professionals.",
+      "date": "2026-11-20",
+      "readingTime": "5 min read",
+      "image": "/images/blog/blog-talent-interview.webp",
+      "imageAlt": "Recruiter speaking with a technology candidate",
+      "href": "/blog/attract-retain-top-it-talent"
+    },
+    {
+      "category": "Talent Management",
+      "title": "The Role of AI in Modern IT Recruitment",
+      "excerpt": "How AI tools are helping companies hire faster, smarter, and more effectively.",
+      "date": "2026-11-14",
+      "readingTime": "6 min read",
+      "image": "/images/blog/blog-ai-recruitment.webp",
+      "imageAlt": "Technology professionals discussing recruitment and software",
+      "href": "/blog/ai-in-modern-it-recruitment"
+    }
+  ],
+  "sidebar": {
+    "searchHeading": "Search Articles",
+    "searchPlaceholder": "Search by topic, keyword...",
+    "categoriesHeading": "Categories",
+    "popularHeading": "Popular Articles",
+    "popularArticles": [
+      {
+        "title": "IT Hiring Trends in the US for 2026",
+        "date": "2026-12-18",
+        "image": "/images/blog/blog-new-york-market.webp",
+        "href": "/blog/it-hiring-trends-us-2026"
+      },
+      {
+        "title": "How to Build a High-Performing Remote Tech Team",
+        "date": "2026-12-10",
+        "image": "/images/blog/blog-remote-work.webp",
+        "href": "/blog/build-high-performing-remote-tech-team"
+      },
+      {
+        "title": "Top IT Skills US Companies Are Hiring for in 2026",
+        "date": "2026-12-05",
+        "image": "/images/blog/blog-technology-coding.webp",
+        "href": "/blog/top-it-skills-us-companies-hiring-2026"
+      }
+    ],
+    "cta": {
+      "heading": "Need Hiring Support?",
+      "body": "Talk to our team and find the right IT talent, faster.",
+      "button": "Hire Talent",
+      "href": "/for-employers",
+      "image": "/images/blog/blog-cta-building.webp"
+    }
+  }
+}

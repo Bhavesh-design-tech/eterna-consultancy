@@ -1,0 +1,96 @@
+{
+  "slug": "about",
+  "title": "About Eterna Solution",
+  "description": "Learn about Eterna Solution and our approach to IT recruitment for US businesses.",
+  "seo": {
+    "title": "About Eterna Solution | US IT Recruitment Partner",
+    "description": "Get to know Eterna Solution and our people-first approach to IT recruitment for US businesses.",
+    "canonical": "/about",
+    "ogImage": "/images/about/about-hero-building.webp",
+    "noIndex": false
+  },
+  "hero": {
+    "eyebrow": "ABOUT ETERNA SOLUTION",
+    "heading": "A Trusted IT Recruitment Partner for US Businesses",
+    "body": "Connecting top technology talent with leading US companies to build high-performing, future-ready teams.",
+    "image": "/images/about/about-hero-building.webp",
+    "imageAlt": "Modern glass office buildings representing business and technology"
+  },
+  "sections": [
+    {
+      "id": "story",
+      "type": "split",
+      "eyebrow": "WHO WE ARE",
+      "heading": "Our Story",
+      "body": "Eterna Solution helps US businesses connect with technology professionals through focused sourcing, clear communication and a people-first recruitment approach. Add the verified company history here before publication.",
+      "image": "/images/about/about-team-collaboration.webp",
+      "imageAlt": "Technology professionals collaborating around a laptop in a modern office"
+    },
+    {
+      "id": "mission",
+      "type": "mission-vision",
+      "items": [
+        {
+          "title": "Our Mission",
+          "body": "To connect US businesses with exceptional IT talent and help them achieve their technology and business goals.",
+          "icon": "/icons/about/mission.svg"
+        },
+        {
+          "title": "Our Vision",
+          "body": "To be a trusted IT recruitment partner for organizations across the United States.",
+          "icon": "/icons/about/vision.svg"
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "type": "values",
+      "heading": "The Principles That Guide Us",
+      "items": [
+        {
+          "title": "Integrity",
+          "body": "We build lasting relationships through honesty and transparency.",
+          "icon": "/icons/about/integrity.svg"
+        },
+        {
+          "title": "Quality",
+          "body": "We focus on matching the right talent to the right role.",
+          "icon": "/icons/about/guarantee.png"
+        },
+        {
+          "title": "Speed",
+          "body": "We move with purpose while maintaining quality.",
+          "icon": "/icons/about/speed.svg"
+        },
+        {
+          "title": "Partnership",
+          "body": "We work collaboratively toward long-term success.",
+          "icon": "/icons/about/partnership.svg"
+        }
+      ]
+    },
+    {
+      "id": "why-eterna",
+      "type": "split-checklist",
+      "heading": "Why Choose Eterna Solution?",
+      "body": "A recruitment partner focused on understanding your hiring needs and connecting you with relevant technology talent.",
+      "image": "/images/about/about-partnership-meeting.webp",
+      "imageAlt": "Recruitment professionals discussing a hiring requirement",
+      "items": [
+        "Specialized focus on IT recruitment",
+        "Understanding of the US technology market",
+        "Role-focused candidate sourcing",
+        "A consultative and client-focused approach",
+        "Commitment to long-term hiring outcomes"
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "heading": "Let\u2019s Build Your Next Great Tech Team",
+      "body": "Partner with Eterna Solution for thoughtful, reliable IT recruitment support.",
+      "button": "Hire IT Talent",
+      "href": "/#contact"
+    }
+  ]
+}

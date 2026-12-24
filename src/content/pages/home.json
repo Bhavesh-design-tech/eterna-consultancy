@@ -1,0 +1,125 @@
+{
+  "slug": "home",
+  "title": "Eterna Solution | IT Recruitment & Staffing Partner",
+  "description": "Eterna Solution helps US businesses connect with technology professionals through focused IT recruitment and staffing support.",
+  "seo": {
+    "title": "Eterna Solution | IT Recruitment & Staffing Partner in the US",
+    "description": "Connect with technology talent through Eterna Solution's focused IT recruitment and staffing support for US businesses.",
+    "canonical": "/",
+    "ogTitle": "Eterna Solution | Connecting IT Talent with US Businesses",
+    "ogDescription": "A people-first IT recruitment and staffing partner for US businesses.",
+    "ogImage": "/images/og/home-page.webp",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "IT RECRUITMENT & STAFFING PARTNER",
+      "heading": "Connecting IT Talent with Leading US Businesses",
+      "description": "Eterna Solution helps US companies find, hire, and retain technology professionals through focused, reliable recruitment solutions.",
+      "image": "/images/home/home-hero-team.webp",
+      "imageAlt": "Technology and recruitment professionals collaborating in a modern corporate office",
+      "primaryCta": { "label": "Hire IT Talent", "href": "#contact" },
+      "secondaryCta": { "label": "Explore Opportunities", "href": "#contact" }
+    },
+    {
+      "type": "trust-strip",
+      "items": [
+        { "value": "500+", "label": "IT Professionals Placed", "icon": "/icons/home/users.svg" },
+        { "value": "100+", "label": "US Businesses Served", "icon": "/icons/home/company.png" },
+        { "value": "95%", "label": "Client Satisfaction", "icon": "/icons/home/award.svg" },
+        { "value": "10+", "label": "Years of Hiring Expertise", "icon": "/icons/home/calendar.svg" }
+      ]
+    },
+    {
+      "type": "solutions",
+      "heading": "Our IT Recruitment Solutions",
+      "description": "Recruitment support designed around your technology hiring needs.",
+      "items": [
+        {
+          "title": "Direct Hire",
+          "description": "Find qualified professionals for permanent technology roles.",
+          "icon": "/icons/home/briefcase.svg"
+        },
+        {
+          "title": "Candidate Screening",
+          "description": "Coordinate role-focused candidate reviews against your requirements.",
+          "icon": "/icons/home/shield-check.svg"
+        },
+        {
+          "title": "Contract-to-Hire",
+          "description": "Explore flexible hiring arrangements where offered and agreed.",
+          "icon": "/icons/home/users.svg"
+        },
+        {
+          "title": "Talent Sourcing",
+          "description": "Identify relevant technology professionals for your open positions.",
+          "icon": "/icons/home/code.svg"
+        }
+      ]
+    },
+    {
+      "type": "featured-banner",
+      "heading": "Build High-Performing Tech Teams",
+      "description": "A thoughtful recruitment approach can help your business connect with the right technology talent.",
+      "image": "/images/home/home-hero-team.webp",
+      "imageAlt": "Professionals collaborating in a corporate workplace",
+      "cta": { "label": "Talk to Our Experts", "href": "#contact" }
+    },
+    {
+      "type": "industry-focus",
+      "heading": "Industries We Serve",
+      "description": "Technology recruitment support across relevant business and technical disciplines.",
+      "items": [
+        { "title": "Technology", "icon": "/icons/home/code.svg" },
+        { "title": "Healthcare IT", "icon": "/icons/home/shield-check.svg" },
+        { "title": "Finance & FinTech", "icon": "/icons/home/database.svg" },
+        { "title": "Retail & E-commerce", "icon": "/icons/home/cart.svg" },
+        { "title": "Manufacturing", "icon": "/icons/home/factory.svg" },
+        { "title": "Education Technology", "icon": "/icons/home/calendar.svg" }
+      ]
+    },
+    {
+      "type": "why-eterna",
+      "heading": "Why Choose Eterna Solution?",
+      "description": "A people-first, role-focused approach to technology recruitment.",
+      "items": [
+        "Focused IT recruitment expertise",
+        "Clear communication throughout the hiring process",
+        "Role-relevant candidate sourcing",
+        "A consultative and client-focused approach"
+      ]
+    },
+    {
+      "type": "recruitment-process",
+      "heading": "Our Hiring Process",
+      "steps": [
+        { "title": "Understand Your Needs", "description": "Clarify the role, skills and hiring priorities." },
+        { "title": "Source Talent", "description": "Identify professionals aligned with the role." },
+        { "title": "Evaluate Candidates", "description": "Coordinate role-relevant screening." },
+        { "title": "Support Interviews", "description": "Help coordinate the next steps." },
+        { "title": "Placement Support", "description": "Support the agreed hiring process through its conclusion." }
+      ]
+    },
+    {
+      "type": "blog-preview",
+      "heading": "Insights for Growing Technology Teams",
+      "description": "Perspectives on IT hiring, talent and the changing workplace.",
+      "emptyState": "New insights are coming soon.",
+      "cta": { "label": "Visit the Blog", "href": "/blog" }
+    },
+    {
+      "type": "testimonial",
+      "quote": "Eterna Solution helped us build a talented engineering team quickly. The process was smooth, professional, and results-driven.",
+      "name": "Michael Carter",
+      "role": "CTO, NextGen Systems"
+    },
+    {
+      "type": "final-cta",
+      "heading": "Let’s Build Your Next Great Tech Team",
+      "description": "Tell us about your hiring needs and start a conversation with Eterna Solution.",
+      "cta": { "label": "Hire IT Talent", "href": "#contact" }
+    }
+  ]
+}

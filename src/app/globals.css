@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --eterna-navy: #10243b;
+  --eterna-blue: #1557a6;
+  --eterna-royal: #2563eb;
+  --eterna-white: #ffffff;
+  --eterna-bg: #f5f8fc;
+  --eterna-ink: #17263b;
+  --eterna-muted: #64748b;
+  --eterna-muted-on-bg: #5f6f83;
+  --eterna-border: #e2e8f0;
+  --eterna-card-radius: 16px;
+  --eterna-button-radius: 8px;
+}
+
+@theme inline {
+  --color-background: var(--eterna-white);
+  --color-foreground: var(--eterna-ink);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  min-height: 100%;
+  background: var(--eterna-white);
+  color: var(--eterna-ink);
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-poppins), var(--font-inter), Arial, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

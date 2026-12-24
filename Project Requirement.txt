@@ -1,0 +1,349 @@
+Eterna Consultancy — Website Theme & Design Direction
+For Eterna Consultancy, I recommend a premium, modern US staffing and recruitment website that communicates trust, professionalism, hiring expertise, and business credibility.
+
+The website should look like an established American recruitment firm, not a generic job portal.
+
+My recommendation: Build a corporate B2B recruitment website using Next.js, with a JSON-driven content management structure, reusable page templates, static blog functionality, and complete SEO and legal-page support.
+1. Recommended brand identity
+E
+
+ETERNA
+CONSULTANCY
+Connecting talent. Building businesses.
+
+Suggested color palette
+Deep Navy#10243B
+
+Royal Blue#2563EB
+
+Soft Gray#F4F6FA
+
+White#FFFFFF
+
+
+Typography
+- Headings: Manrope or Plus Jakarta Sans
+- Body: Inter
+- Buttons: Medium/semi-bold
+
+Website pages and navigation
+I recommend the following initial website structure.
+ETERNA CONSULTANCY
+Main navigation
+
+HOME
+
+ABOUT
+
+SERVICES
+
+INDUSTRIES
+
+BLOG
+
+CONTACT
+
+Connecting Exceptional Talent With Ambitious Businesses.
+Strategic recruitment solutions to help US businesses identify, attract and hire the right talent.
+Hire Talent
+
+Explore Careers
+
+
+Illustrative homepage hero and navigation structure.
+Complete page list
+Page	Purpose
+Home	Trustworthy introduction and lead generation
+About Us	Company background, mission and values
+Services	Recruitment and staffing services
+Industries	Industries and job categories served
+For Employers	Hiring solutions and hiring request
+For Candidates	Candidate introduction and CV submission
+Contact Us	Contact details and inquiry form
+Blog	Static blog listing
+Blog Details	Individual article pages
+Privacy Policy	Privacy disclosures
+Terms & Conditions	Website terms
+Cookie Policy	Cookie disclosures
+Disclaimer	Website and service disclaimer
+Accessibility Statement	Accessibility commitment
+Equal Opportunity Statement	Fair hiring and nondiscrimination
+For the first release, the Blog page can show a static placeholder such as "Insights coming soon." The architecture should already support adding blog articles through JSON.
+4. Next.js architecture — JSON-driven website
+This is particularly important because you don't want to edit React components every time you add or update a page.
+
+I recommend:
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- JSON-based content storage
+- Static Site Generation (SSG)
+- Reusable page sections
+- Server-rendered SEO metadata
+- Responsive design
+Suggested project structure
+eterna-consultancy/
+│
+├── public/
+│   ├── images/
+│   ├── icons/
+│   ├── logo/
+│   ├── favicon.ico
+│   └── og/
+│
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── [slug]/
+│   │   │   └── page.tsx
+│   │   ├── blog/
+│   │   │   ├── page.tsx
+│   │   │   └── [slug]/page.tsx
+│   │   ├── sitemap.ts
+│   │   ├── robots.ts
+│   │   └── globals.css
+│   │
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Hero.tsx
+│   │   ├── CTA.tsx
+│   │   ├── ContactForm.tsx
+│   │   └── sections/
+│   │
+│   ├── content/
+│   │   ├── site.json
+│   │   ├── navigation.json
+│   │   ├── pages/
+│   │   │   ├── home.json
+│   │   │   ├── about.json
+│   │   │   ├── services.json
+│   │   │   ├── industries.json
+│   │   │   └── contact.json
+│   │   ├── blog/
+│   │   └── legal/
+│   │
+│   ├── lib/
+│   │   ├── content.ts
+│   │   ├── seo.ts
+│   │   └── schema.ts
+│   │
+│   └── types/
+│       └── content.ts
+│
+└── package.json
+
+
+How the JSON content system works
+For example, services.json:
+{
+  "slug": "services",
+  "title": "Recruitment Services",
+  "description": "Recruitment solutions for US businesses.",
+  "seo": {
+    "title": "Recruitment Services | Eterna Consultancy",
+    "description": "Discover recruitment solutions for your business.",
+    "ogImage": "/og/services.jpg",
+    "noIndex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "heading": "Find the Right Talent",
+      "subheading": "Recruitment solutions built around your hiring goals.",
+      "buttonText": "Contact Our Team",
+      "buttonLink": "/contact"
+    },
+    {
+      "type": "features",
+      "heading": "Our Recruitment Solutions",
+      "items": [
+        {
+          "title": "Direct Hire",
+          "description": "Permanent recruitment solutions."
+        },
+        {
+          "title": "Talent Sourcing",
+          "description": "Finding qualified professionals."
+        }
+      ]
+    }
+  ]
+}
+
+
+The static page creation flow
+1. Add a JSON file
+
+content/pages/new-page.json
+
+2. Read and validate JSON
+
+Content loader + schema validation
+
+3. Render reusable sections
+
+Hero, features, testimonials, CTA, etc.
+
+Generated page
+4. Static HTML page
+
+/new-page — SEO metadata included
+
+
+Important development requirement: Use generateStaticParams() for all JSON-defined pages and configure dynamic routes for static generation. When JSON changes, the site must be rebuilt/redeployed to publish those changes. This is static generation, not a live CMS.
+
+You should be able to add a new page by adding a JSON file, without creating another React page component.
+5. SEO, OG Graph and Google optimization
+Every page should have independent SEO settings maintained through JSON.
+SEO feature	Implementation
+Page title	Unique title per page
+Meta description	Unique description
+Canonical URL	Self-referencing canonical
+OG title	Facebook, LinkedIn previews
+OG description	Social sharing description
+OG image	Custom 1200 × 630 image
+Twitter card	summary_large_image
+Sitemap	Automatic XML sitemap
+Robots.txt	Search engine crawl rules
+Schema markup	Organization, WebSite, Article
+Breadcrumbs	BreadcrumbList schema
+Internal links	Related pages and services
+Performance	Core Web Vitals optimization
+Example JSON SEO configuration:
+{
+  "seo": {
+    "title": "US Recruitment Agency | Eterna Consultancy",
+    "description": "Helping US businesses connect with qualified talent through professional recruitment solutions.",
+    "canonical": "https://www.example.com/services",
+    "ogTitle": "Recruitment Solutions",
+    "ogDescription": "Find the right talent for your business.",
+    "ogImage": "/og/services.jpg",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  }
+}
+
+
+Replace the example domain with Eterna Consultancy's actual domain.
+
+Additional SEO requirements:
+- Semantic HTML5.
+- Proper H1, H2 and H3 hierarchy.
+- Alt text for every meaningful image.
+- Google Search Console integration.
+- Google Analytics 4 integration, subject to applicable consent requirements.
+- Local SEO only for genuine business locations.
+- Industry-specific landing pages.
+- No duplicate metadata or thin, automatically generated pages.
+6. US legal pages and compliance
+Since the company is registered in the US, the website should have a proper legal section.
+
+Recommended pages:
+Legal page	What it covers
+Privacy Policy	Collection, processing, retention and sharing of personal data
+Terms of Use	Website usage and limitations
+Cookie Policy	Cookies and tracking technologies
+Disclaimer	General business and website disclaimers
+Accessibility Statement	Website accessibility commitment
+Equal Employment Opportunity	Nondiscrimination statement
+Candidate Privacy Notice	Handling resumes and applicant information
+SMS Terms	If you communicate with candidates through SMS
+For the US market, pay particular attention to:
+- Applicable state privacy laws, including California requirements where relevant.
+- EEOC and applicable federal employment nondiscrimination requirements.
+- Proper candidate consent and data retention practices.
+- FTC requirements for truthful advertising and business claims.
+- Accessibility considerations, including WCAG.
+- TCPA and applicable messaging rules if using automated calls or SMS.
+These pages should reflect the actual business operations, registration details, data practices and applicable jurisdictions. US registration alone does not automatically establish compliance with every state or federal requirement. Have a US-qualified attorney review the final policies.
+7. Homepage content recommendation
+Here is the content flow I would use for the actual website.
+Section 01 — Hero
+The Right Talent. The Right Opportunity. The Right Connection.
+Eterna Consultancy helps businesses find qualified professionals through thoughtful, reliable recruitment solutions.
+Hire Talent
+Find Opportunities
+
+trisearch.com
+
+
+
+Section 02 — Trust
+Your Recruitment Partner
+
+Company introduction, recruitment philosophy, transparent hiring process and genuine business credentials.
+
+Section 03 — Services
+Recruitment Solutions That Move Businesses Forward
+Direct Hire
+
+Talent Sourcing
+
+Professional Recruitment
+
+Corporate Hiring
+
+
+
+Section 04 — Industries
+Connecting Talent Across Industries
+
+Technology, healthcare, finance, engineering and professional services — include only sectors the company actually serves.
+
+Section 05 — Process
+Our Recruitment Process
+1. Understand hiring requirements.
+2. Source qualified professionals.
+3. Screen and evaluate candidates.
+4. Coordinate interviews.
+5. Support placement.
+
+Section 06 — Blog
+Insights for Employers and Professionals
+
+Static blog listing with article cards and a coming-soon state.
+
+Section 07 — CTA
+Let's Build Your Next Great Team.
+Tell us about your hiring needs and connect with Eterna Consultancy.
+Request a Consultation
+
+
+8. My recommended technology stack
+Technology	Purpose
+Next.js	Frontend and routing
+TypeScript	Type safety
+Tailwind CSS	Styling
+Lucide Icons	Icons
+Framer Motion	Subtle animations
+Zod	JSON validation
+React Hook Form	Contact forms
+Resend / SMTP	Inquiry notifications
+Vercel	Hosting and deployment
+Google Analytics	Website analytics
+For contact forms, use server-side validation, spam protection, secure storage and a proper email notification workflow. Don't expose API keys in frontend code.
+9. Final recommendation for Eterna Consultancy
+Recommended combination
+I would combine:
+- Template 01: Corporate Trust as the main design.
+- Template 02: Modern Tech Recruitment for service and industry pages.
+- Template 04: Dual Audience for employer and candidate conversion.
+This combination will make Eterna Consultancy look like a professional US recruitment firm while keeping the website approachable.
+Development checklist
+- [ ] Responsive desktop, tablet and mobile.
+- [ ] JSON-based page content.
+- [ ] Add pages without creating React components.
+- [ ] Static page generation.
+- [ ] Static blog with future article support.
+- [ ] Contact form and email notifications.
+- [ ] Complete legal pages.
+- [ ] Dynamic SEO metadata.
+- [ ] Open Graph and Twitter cards.
+- [ ] Sitemap and robots.txt.
+- [ ] Schema markup.
+- [ ] Google Analytics and Search Console.
+- [ ] Fast loading and optimized images.
+- [ ] Secure deployment.
+One important clarification: Having a US-registered company and having a US-registered domain are different things. The website should display the real US legal entity name, registered business address and other required disclosures accurately.

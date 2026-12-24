@@ -1,0 +1,188 @@
+Eterna Solution — Complete Website Blueprint
+We'll use your uploaded screenshot as the primary design reference. The website will follow the same visual identity across every page:
+- White background with deep navy typography.
+- Royal blue buttons and accents.
+- Professional corporate photography.
+- Clean navigation and spacious sections.
+- Modern cards, subtle shadows and rounded corners.
+- Consistent header, footer and CTA sections.
+The website will position Eterna Solution as a professional US-focused IT recruitment and staffing company.
+1. Complete website page structure
+I recommend these 12 pages for the first version.
+#	Page	Main purpose
+1	Home	Main introduction and conversion
+2	About Us	Company story, mission and values
+3	Services	Recruitment services
+4	Industries	IT recruitment specializations
+5	For Employers	Generate business hiring leads
+6	For Candidates	Attract technology professionals
+7	Contact Us	Contact and inquiry form
+8	Blog	Static blog listing
+9	Blog Details	Individual article template
+10	Privacy Policy	Privacy disclosures
+11	Terms & Conditions	Website terms
+12	Cookie Policy	Cookie disclosures
+Additional legal pages: Equal Employment Opportunity, Candidate Privacy Notice, Accessibility Statement and Disclaimer.
+2. Individual page content and layout
+01 — Home
+1. Header and navigation.
+2. Hero section with your selected headline and team photograph.
+3. Trust statistics (only verified company figures).
+4. About Eterna Solution.
+5. Recruitment services.
+6. IT specialties.
+7. Why choose us.
+8. Recruitment process.
+9. Employer and candidate CTA.
+10. Latest insights.
+11. Contact CTA.
+12. Footer.
+02 — About Us
+1. Company introduction.
+2. Our story.
+3. Mission and vision.
+4. Core values.
+5. Recruitment philosophy.
+6. Why work with Eterna Solution.
+7. CTA.
+03 — Services
+1. Services hero.
+2. Direct-hire recruitment.
+3. IT talent sourcing.
+4. Technical screening coordination.
+5. Contract staffing, if offered.
+6. Recruitment partnership.
+7. Hiring process.
+8. Employer CTA.
+04 — Industries
+1. Industries hero.
+2. Software engineering.
+3. Cloud and DevOps.
+4. Data and analytics.
+5. Cybersecurity.
+6. IT infrastructure.
+7. Product and project management.
+8. CTA.
+05 — For Employers
+1. Employer-focused hero.
+2. Hiring challenges.
+3. Recruitment solutions.
+4. How our process works.
+5. Roles we recruit for.
+6. Hiring inquiry form.
+7. CTA.
+06 — For Candidates
+1. Candidate-focused hero.
+2. Career opportunities.
+3. Technology specializations.
+4. Candidate process.
+5. Resume submission.
+6. Candidate privacy information.
+07 — Contact Us
+1. Contact hero.
+2. Company contact information.
+3. Employer inquiry form.
+4. Candidate inquiry option.
+5. Business address.
+6. Footer.
+08 — Blog
+- Blog hero.
+- Featured article area.
+- Article cards.
+- Categories.
+- Pagination.
+- Coming-soon state until articles are published.
+09 — Blog Details
+- Article title and featured image.
+- Author and publication date.
+- Article body.
+- Related articles.
+- Contact CTA.
+10–12 — Legal pages
+
+Use a consistent, readable legal-document layout with page title, effective date, sections and footer links.
+3. Complete webpage visual designs
+I've prepared two visual boards showing the website pages in your selected theme.
+Design board 1 — Main website pages
+designbub.com
+
+
+Includes:
+- Home
+- About Us
+- Services
+- Industries
+- For Employers
+- For Candidates
+- Blog
+- Contact Us
+Design board 2 — Extended website and legal layouts
+polynorm.ch
+
+
+Includes:
+- Full homepage layout
+- About and service pages
+- Industry and employer pages
+- Candidate page
+- Blog listing
+- Blog article detail
+- Contact page
+- Legal page design
+These are visual design mockups; the final website will use responsive, editable components rather than flattened images.
+4. Consistent page design system
+
+
+Header
+
+Logo, navigation and Hire Talent button.
+
+
+
+Hero
+
+Headline, description, CTA and relevant image.
+
+
+
+Content sections
+
+Cards, icons, images and information.
+
+
+
+Footer
+
+Navigation, contact details and legal links.
+
+
+5. Development structure
+Keep the following routes:
+/
+├── /about
+├── /services
+├── /industries
+├── /employers
+├── /candidates
+├── /contact
+├── /blog
+├── /blog/[slug]
+└── /legal
+    ├── /privacy-policy
+    ├── /terms
+    ├── /cookie-policy
+    ├── /disclaimer
+    ├── /accessibility
+    ├── /equal-opportunity
+    └── /candidate-privacy
+
+
+Every page should have its own JSON content, SEO title, meta description, OG image and reusable section configuration.
+6. Important recommendations before development
+Three things I would change from the illustrative mockups:
+1. Don't publish the example statistics such as 500+ placements or 95% satisfaction until you have verified company data.
+2. Use genuine US business contact information rather than placeholder addresses.
+3. Keep the employer inquiry form more prominent than the candidate form because employer acquisition is your primary business objective.
+My recommendation: Start development with the Home, About, Services, Industries, For Employers and Contact pages. Then add Candidates, Blog and legal pages using the same design system.
+
+This gives Eterna Solution a consistent, professional recruitment website without needing a different design for every page.

@@ -1,0 +1,100 @@
+{
+  "slug": "for-employers",
+  "title": "Hire Top IT Talent for Your Business",
+  "description": "Build, scale, and strengthen your technology teams with Eterna Solution.",
+  "seo": {
+    "title": "Hire Top IT Talent for Your Business | Eterna Solution",
+    "description": "Build, scale, and strengthen your technology teams with Eterna Solution. Flexible hiring models, a streamlined process, and pre-vetted IT professionals.",
+    "canonical": "/for-employers",
+    "ogTitle": "For Employers | Eterna Solution",
+    "ogDescription": "Flexible hiring models and a streamlined process to build your technology team.",
+    "ogImage": "/images/employers/employers-hero-team-photo.webp",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  },
+  "hero": {
+    "heading": "Hire Top IT Talent for Your Business",
+    "description": "Build, scale, and strengthen your technology teams with Eterna Solution.",
+    "image": "/images/employers/employers-hero-team-photo.webp",
+    "imageAlt": "Two colleagues discussing work in a modern office",
+    "primaryCta": { "label": "Hire Talent", "href": "/#contact" },
+    "secondaryCta": { "label": "Schedule a Consultation", "href": "/#contact" }
+  },
+  "benefits": [
+    {
+      "icon": "/icons/employers/users.svg",
+      "title": "Access Skilled Talent",
+      "description": "Pre-screened, job-ready IT professionals."
+    },
+    {
+      "icon": "/icons/employers/zap.svg",
+      "title": "Faster Hiring",
+      "description": "Reduce time-to-hire and fill critical roles quickly."
+    },
+    {
+      "icon": "/icons/employers/layers.svg",
+      "title": "Scalable Solutions",
+      "description": "Flexible hiring models to match your business needs."
+    },
+    {
+      "icon": "/icons/employers/shield-check.svg",
+      "title": "Trusted Partner",
+      "description": "A reliable recruitment partner for long-term growth."
+    }
+  ],
+  "hiringProcess": {
+    "eyebrow": "Our Hiring Process",
+    "heading": "A Streamlined Process to Build Your Team",
+    "description": "A simple, transparent, and effective hiring journey designed for busy hiring managers.",
+    "steps": [
+      { "icon": "/icons/employers/search.svg", "title": "1. Share Your Needs" },
+      { "icon": "/icons/employers/users.svg", "title": "2. Get Curated Talent" },
+      { "icon": "/icons/employers/clipboard-check.svg", "title": "3. Interview & Evaluate" },
+      { "icon": "/icons/employers/handshake.svg", "title": "4. Finalize & Onboard" },
+      { "icon": "/icons/employers/rocket.svg", "title": "5. Scale with Confidence" }
+    ]
+  },
+  "whyChoose": {
+    "heading": "Why Employers Choose Eterna Solution?",
+    "image": "/images/employers/employers-why-choose-team-photo.webp",
+    "imageAlt": "Three colleagues discussing work around a table in a modern office",
+    "points": [
+      "Access to a pre-vetted, high-quality talent pool",
+      "Faster and more efficient hiring",
+      "Flexible engagement and staffing models",
+      "Industry and role-specific hiring expertise",
+      "Dedicated account and recruitment support"
+    ]
+  },
+  "hiringModels": {
+    "eyebrow": "Hiring Models",
+    "heading": "Flexible Hiring Models for Your Business",
+    "description": "Choose the engagement model that best fits your current and future hiring needs.",
+    "items": [
+      {
+        "icon": "/icons/employers/users.svg",
+        "title": "Direct Hire",
+        "description": "Hire full-time IT professionals for long-term growth.",
+        "href": "/#contact"
+      },
+      {
+        "icon": "/icons/employers/layers.svg",
+        "title": "Contract Staffing",
+        "description": "Quickly scale your team with skilled contract professionals.",
+        "href": "/#contact"
+      },
+      {
+        "icon": "/icons/employers/users-cog.svg",
+        "title": "RPO (Recruitment Process Outsourcing)",
+        "description": "End-to-end recruitment support as an extension of your team.",
+        "href": "/#contact"
+      }
+    ]
+  },
+  "closingCta": {
+    "icon": "/icons/employers/target.svg",
+    "heading": "Ready to Hire?",
+    "description": "Let's find the right IT talent for your team and business goals.",
+    "cta": { "label": "Hire IT Talent", "href": "/#contact" }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "services",
+  "title": "IT Staffing & Recruitment Services",
+  "description": "Explore flexible IT staffing and recruitment services from Eterna Solution, including contract staffing, direct hire, contract-to-hire, RPO and dedicated teams.",
+  "seo": {
+    "title": "IT Staffing & Recruitment Services | Eterna Solution",
+    "description": "Explore flexible IT staffing and recruitment services from Eterna Solution, including contract staffing, direct hire, contract-to-hire, RPO and dedicated teams.",
+    "canonical": "/services",
+    "ogTitle": "Eterna Solution | End-to-End IT Staffing & Talent Solutions",
+    "ogDescription": "Flexible, reliable, and scalable hiring solutions to help you build high-performing technology teams in the US.",
+    "ogImage": "/images/services/hero-team-office.webp",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  },
+  "hero": {
+    "eyebrow": "Our Services",
+    "heading": "End-to-End IT Staffing & Talent Solutions",
+    "description": "Flexible, reliable, and scalable hiring solutions to help you build high-performing technology teams in the US.",
+    "image": "/images/services/hero-team-office.webp",
+    "imageAlt": "Technology professional working on a laptop with colleagues in a meeting room",
+    "primaryCta": { "label": "Hire Talent", "href": "/#contact" },
+    "secondaryCta": { "label": "Talk to an Expert", "href": "/#contact" }
+  },
+  "sections": [
+    {
+      "type": "service-strip",
+      "items": [
+        { "label": "IT Staffing", "icon": "/icons/services/users.svg", "href": "#it-staffing" },
+        { "label": "Talent Search", "icon": "/icons/services/search.svg", "href": "#talent-search" },
+        { "label": "RPO", "icon": "/icons/services/users.svg", "href": "#rpo" },
+        { "label": "VMS Support", "icon": "/icons/services/briefcase.svg", "href": "#vms-support" },
+        { "label": "Offshore Teams", "icon": "/icons/services/globe.svg", "href": "#offshore-teams" }
+      ]
+    },
+    {
+      "type": "service-grid",
+      "eyebrow": "What We Offer",
+      "heading": "Our Staffing & Recruitment Services",
+      "description": "Custom recruitment solutions designed around your business goals, technology needs, and hiring plans.",
+      "items": [
+        {
+          "id": "it-staffing",
+          "title": "IT Staffing",
+          "description": "Find skilled technology professionals for contract, contract-to-hire, and project-based roles.",
+          "image": "/images/services/service-it-staffing.webp",
+          "imageAlt": "Hands typing on a laptop displaying code at a wooden desk",
+          "icon": "/icons/services/users.svg",
+          "href": "/#contact"
+        },
+        {
+          "id": "talent-search",
+          "title": "Talent Search (Direct Hire)",
+          "description": "Identify and recruit qualified professionals for permanent, long-term positions.",
+          "image": "/images/services/service-talent-search.webp",
+          "imageAlt": "IT professional taking notes while working on a laptop",
+          "icon": "/icons/services/search.svg",
+          "href": "/#contact"
+        },
+        {
+          "id": "rpo",
+          "title": "Recruitment Process Outsourcing (RPO)",
+          "description": "Extend your hiring capability with structured recruitment support and talent pipeline management.",
+          "image": "/images/services/service-rpo-team.webp",
+          "imageAlt": "Recruiting team discussing candidates around a meeting table",
+          "icon": "/icons/services/briefcase.svg",
+          "href": "/#contact"
+        },
+        {
+          "id": "vms-support",
+          "title": "Vendor Management Support",
+          "description": "Support contingent workforce coordination and streamline vendor-related hiring workflows.",
+          "image": "/images/services/service-vms-analytics.webp",
+          "imageAlt": "Analytics dashboard with charts on a monitor in an office",
+          "icon": "/icons/services/layers.svg",
+          "href": "/#contact"
+        },
+        {
+          "id": "offshore-teams",
+          "title": "Offshore Dedicated Teams",
+          "description": "Build a dedicated technology team in India to support your business and delivery goals.",
+          "image": "/images/services/service-offshore-team.webp",
+          "imageAlt": "Dedicated team of IT professionals working at computers in an open-plan office",
+          "icon": "/icons/services/network.svg",
+          "href": "/#contact"
+        }
+      ]
+    },
+    {
+      "type": "process",
+      "eyebrow": "How We Work",
+      "heading": "A Simple, Transparent Process",
+      "items": [
+        { "title": "Understand Your Needs", "icon": "/icons/services/clipboard-list.svg" },
+        { "title": "Source & Screen Talent", "icon": "/icons/services/search.svg" },
+        { "title": "Shortlist & Present Profiles", "icon": "/icons/services/users.svg" },
+        { "title": "Interview & Selection", "icon": "/icons/services/calendar-check.svg" },
+        { "title": "Onboard & Scale", "icon": "/icons/services/rocket.svg" }
+      ]
+    },
+    {
+      "type": "why-choose",
+      "heading": "Why Choose Eterna Solution?",
+      "image": "/images/services/why-choose-team.webp",
+      "imageAlt": "Colleagues collaborating around a laptop in a bright office",
+      "items": [
+        "Access to a pre-vetted pool of skilled IT talent",
+        "Faster hiring and reduced time-to-fill",
+        "Flexible engagement models to match hiring needs",
+        "Scalable recruitment support for growing teams",
+        "A responsive partner throughout the hiring process"
+      ]
+    },
+    {
+      "type": "closing-cta",
+      "heading": "Let’s Build Your Team",
+      "description": "Tell us about your hiring needs and our team will help you find the right talent.",
+      "icon": "/icons/services/handshake.svg",
+      "cta": { "label": "Get Started Today", "href": "/#contact" }
+    }
+  ]
+}

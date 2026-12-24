@@ -1,0 +1,111 @@
+{
+  "slug": "industries",
+  "title": "IT Talent for High-Growth Industries",
+  "description": "We help US businesses across multiple industries build skilled, future-ready technology teams.",
+  "seo": {
+    "title": "IT Talent for High-Growth Industries | Eterna Solution",
+    "description": "IT talent tailored to the unique needs of each industry — technology, healthcare, finance, retail, manufacturing, education, telecommunications, and logistics.",
+    "canonical": "/industries",
+    "ogTitle": "Industries We Serve | Eterna Solution",
+    "ogDescription": "Supporting diverse industries across the US with industry-focused IT hiring.",
+    "ogImage": "/images/industries/hero-nyc-skyline.webp",
+    "twitterCard": "summary_large_image",
+    "noIndex": false
+  },
+  "hero": {
+    "heading": "IT Talent for High-Growth Industries",
+    "description": "We help US businesses across multiple industries build skilled, future-ready technology teams.",
+    "image": "/images/industries/hero-nyc-skyline.webp",
+    "imageAlt": "New York City skyline at sunset",
+    "primaryCta": { "label": "Hire IT Talent", "href": "/#contact" },
+    "secondaryCta": { "label": "Explore Industries", "href": "#industries" }
+  },
+  "industries": {
+    "eyebrow": "Industries We Serve",
+    "heading": "Supporting Diverse Industries Across the US",
+    "description": "From fast-growing startups to global enterprises, we deliver top IT talent tailored to the unique needs of each industry.",
+    "items": [
+      {
+        "title": "Technology",
+        "description": "Engineering, product, cloud, and data talent.",
+        "icon": "/icons/industries/code.svg"
+      },
+      {
+        "title": "Healthcare & Life Sciences",
+        "description": "EMR, interoperability, health tech, and IT support.",
+        "icon": "/icons/industries/heart-pulse.svg"
+      },
+      {
+        "title": "Finance & FinTech",
+        "description": "Core banking, payment systems, risk, and security.",
+        "icon": "/icons/industries/coins.svg"
+      },
+      {
+        "title": "Retail & E-commerce",
+        "description": "Platform, analytics, and customer experience.",
+        "icon": "/icons/industries/shopping-cart.svg"
+      },
+      {
+        "title": "Manufacturing",
+        "description": "ERP, automation, and digital transformation.",
+        "icon": "/icons/industries/factory.svg"
+      },
+      {
+        "title": "Education & EdTech",
+        "description": "LMS, product, and platform engineering.",
+        "icon": "/icons/industries/graduation-cap.svg"
+      },
+      {
+        "title": "Telecommunications",
+        "description": "Network, cloud, and infrastructure talent.",
+        "icon": "/icons/industries/radio-tower.svg"
+      },
+      {
+        "title": "Logistics & Supply Chain",
+        "description": "Operations, planning, and technology support.",
+        "icon": "/icons/industries/package.svg"
+      }
+    ]
+  },
+  "moreBanner": {
+    "title": "And Many More...",
+    "description": "From startups to enterprises, we support IT hiring across a wide range of industries in the US.",
+    "image": "/images/industries/industry-team-meeting.webp",
+    "imageAlt": "Colleagues collaborating during a meeting in a modern office",
+    "cta": { "label": "Talk to Our Experts", "href": "/#contact" }
+  },
+  "benefits": {
+    "eyebrow": "Why It Matters",
+    "heading": "Industry-Focused Hiring Delivers Better Results",
+    "description": "We combine industry knowledge with deep talent expertise to help you hire faster, smarter, and at scale.",
+    "items": [
+      {
+        "title": "Faster Hiring",
+        "description": "Access pre-vetted talent with industry experience.",
+        "icon": "/icons/industries/zap.svg"
+      },
+      {
+        "title": "Right-Fit Talent",
+        "description": "Candidates who understand your business and domain.",
+        "icon": "/icons/industries/target.svg"
+      },
+      {
+        "title": "Scalable Teams",
+        "description": "Build and scale teams as your business grows.",
+        "icon": "/icons/industries/chart.svg"
+      },
+      {
+        "title": "Lower Hiring Risk",
+        "description": "Quality, compliance, and long-term retention.",
+        "icon": "/icons/industries/shield-check.svg"
+      }
+    ]
+  },
+  "closingCta": {
+    "heading": "Hire Industry-Specific IT Talent Today",
+    "description": "Partner with Eterna Solution to build high-performing, industry-ready teams for your business.",
+    "image": "/images/industries/cta-office-building.webp",
+    "imageAlt": "Modern glass office building against a blue sky",
+    "cta": { "label": "Hire IT Talent", "href": "/#contact" }
+  }
+}
