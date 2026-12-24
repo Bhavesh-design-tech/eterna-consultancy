@@ -106,7 +106,6 @@
       "type": "blog-preview",
       "heading": "Insights for Growing Technology Teams",
       "description": "Perspectives on IT hiring, talent and the changing workplace.",
-      "emptyState": "New insights are coming soon.",
       "cta": { "label": "Visit the Blog", "href": "/blog" }
     },
     {

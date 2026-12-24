@@ -84,7 +84,6 @@ const sectionSchema = z.discriminatedUnion("type", [
     type: z.literal("blog-preview"),
     heading: z.string().min(1),
     description: z.string().min(1),
-    emptyState: z.string().min(1),
     cta: ctaSchema,
   }),
   z.object({

@@ -1,8 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
+import blogPage from "../../content/pages/blog.json";
 import type { PageContent } from "@/lib/content-schema";
+import { blogPageSchema } from "../../lib/content-schema";
+import { ArticleCard } from "../blog/blog-sections";
 
 type HomeSection = PageContent["sections"][number];
+
+const blogArticles = blogPageSchema.parse(blogPage).articles.slice(0, 3);
 
 function Icon({ src }: { src?: string }) {
   if (!src) return null;
@@ -242,8 +247,12 @@ function HomeSection({ section }: { section: HomeSection }) {
         <section id="blog" className="scroll-mt-24 bg-white">
           <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
             <SectionHeading heading={section.heading} description={section.description} />
-            <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-y border-[var(--eterna-border)] py-6">
-              <p className="text-sm text-[var(--eterna-muted)]">{section.emptyState}</p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {blogArticles.map((article) => (
+                <ArticleCard key={article.href} article={article} />
+              ))}
+            </div>
+            <div className="mt-8 flex justify-center border-t border-[var(--eterna-border)] pt-6">
               <ActionLink href={section.cta.href} variant="secondary">
                 {section.cta.label}
               </ActionLink>

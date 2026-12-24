@@ -39,7 +39,21 @@ describe("HomeSections", () => {
     expect(markup).toContain("Client Satisfaction");
     expect(markup).toContain("Years of Hiring Expertise");
     expect(markup).not.toContain("[VERIFIED");
-    expect(markup).toContain("New insights are coming soon.");
+    expect(markup).not.toContain("New insights are coming soon.");
+  });
+
+  it("renders the three newest blog cards with only the live article linked", () => {
+    const markup = render();
+
+    // First three articles from the blog listing.
+    expect(markup).toContain("IT Hiring Trends in the US for 2026");
+    expect(markup).toContain("How to Build a High-Performing Remote Tech Team");
+    expect(markup).toContain("How to Build a Future-Ready IT Workforce");
+
+    // Only the published card links to its detail page; the other two stay pending.
+    expect(markup.match(/href="\/blog\/how-to-build-a-future-ready-it-workforce"/g)?.length).toBe(1);
+    expect(markup.match(/Coming soon/g)?.length).toBe(2);
+    expect(markup).toContain("Visit the Blog");
   });
 
   it("uses the approved navy CTA palette", () => {

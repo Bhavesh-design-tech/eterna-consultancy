@@ -54,7 +54,7 @@ function BlogHero({ hero }: { hero: BlogPageContent["hero"] }) {
   );
 }
 
-function ArticleCard({ article }: { article: BlogPageContent["articles"][number] }) {
+export function ArticleCard({ article }: { article: BlogPageContent["articles"][number] }) {
   return (
     <article className="flex flex-col overflow-hidden rounded-[var(--eterna-card-radius)] border border-[var(--eterna-border)] bg-white shadow-sm">
       <div className="relative aspect-[16/10] bg-[var(--eterna-bg)]">

@@ -41,10 +41,14 @@ describe("AboutSections", () => {
     );
   });
 
-  it("uses the royal-blue filled button palette", () => {
+  it("uses the theme's white button on the navy CTA banner", () => {
     const markup = renderToStaticMarkup(<AboutSections page={page} />);
 
-    expect(markup).toMatch(/class="[^"]*bg-\[var\(--eterna-royal\)\][^"]*text-white/);
+    const ctaButton = markup.match(/<a[^>]*>Hire IT Talent/)?.[0] ?? "";
+    expect(ctaButton).toContain("bg-white");
+    expect(ctaButton).toContain("text-[var(--eterna-navy)]");
+    // No royal-blue fill anywhere on the page — the CTA arrow icon is blue and must sit on white.
+    expect(markup).not.toContain("bg-[var(--eterna-royal)]");
   });
 
   it("does not publish unverified statistics or dead-page links", () => {
